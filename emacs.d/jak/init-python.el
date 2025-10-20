@@ -110,7 +110,7 @@ FILTER is function that runs after the process is finished, its args should be
   ;;(global-unset-key (kbd "C-c C-v"));; unset python mode map
   ;;(define-key python-mode-map (kbd "C-c C-v") nil)
   :custom
-  (python-shell-interpreter "ipython")
+  ;; (python-shell-interpreter "ipython")
   (python-shell-interpreter-args "-i --simple-prompt")
   (python-indent-guess-indent-offset-verbose nil)
   :bind
